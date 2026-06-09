@@ -12,5 +12,5 @@ using StorageApi.Models;
         {
         }
 
-        public DbSet<StorageApi.Models.Product> Product { get; set; } = default!;
+        public DbSet<StorageApi.Models.Product> Products { get; set; } = default!;
     }

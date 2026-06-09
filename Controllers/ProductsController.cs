@@ -5,7 +5,7 @@ namespace StorageApi.Controllers;
 
 [ApiController]
 [Route("Products")]
-public class ProductsController : ControllerBase
+public class ProductsController : Controller
 {
     [HttpGet]
     public IEnumerable<Product> Get()
